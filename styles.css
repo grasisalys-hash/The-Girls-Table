@@ -416,8 +416,12 @@ blockquote.testimonial cite {
 
 .upcoming-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
   gap: 20px;
+}
+@media (min-width: 720px) {
+  .upcoming-list { grid-template-columns: repeat(3, 1fr); }
+  .upcoming-card:last-child:nth-child(3n+1) { grid-column: 2; }
 }
 
 .upcoming-card {
@@ -480,7 +484,6 @@ blockquote.testimonial cite {
   padding: 3px 10px;
   border-radius: 999px;
 }
-.upcoming-card.is-sold-out { opacity: 0.75; }
 
 /* ---------- FAQ ---------- */
 .faq-list {
