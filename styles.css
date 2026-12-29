@@ -142,12 +142,23 @@ header {
 .logo .script { font-size: 1.5rem; margin-right: 2px; }
 
 .nav-links {
-  display: flex;
-  gap: 20px;
   list-style: none;
   margin: 0;
   padding: 0;
+  position: fixed;
+  top: 68px;
+  left: 0;
+  right: 0;
+  background: var(--cream-soft);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 24px;
+  gap: 16px;
+  border-bottom: 1px solid var(--line);
+  transform: translateY(-140%);
+  transition: transform 0.25s ease;
 }
+.nav-links.open { transform: translateY(0); }
 .nav-links a {
   text-decoration: none;
   color: var(--ink);
@@ -160,22 +171,17 @@ header {
 .nav-cta { display: flex; align-items: center; gap: 18px; flex-shrink: 0; }
 .nav-cta .btn { gap: 0; }
 
+@media (max-width: 1060px) {
+  .nav-cta .btn span.long { display: none; }
+}
+
 .nav-toggle {
-  display: none;
+  display: block;
   background: none;
   border: none;
   font-size: 1.6rem;
   color: var(--red);
   cursor: pointer;
-}
-
-@media (max-width: 1060px) {
-  .nav-links { position: fixed; top: 68px; left: 0; right: 0; background: var(--cream-soft);
-    flex-direction: column; padding: 20px 24px; gap: 16px; border-bottom: 1px solid var(--line);
-    transform: translateY(-140%); transition: transform 0.25s ease; }
-  .nav-links.open { transform: translateY(0); }
-  .nav-toggle { display: block; }
-  .nav-cta .btn span.long { display: none; }
 }
 
 /* ---------- Hero ---------- */
