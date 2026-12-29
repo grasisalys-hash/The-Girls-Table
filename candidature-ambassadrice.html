@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Candidature Ambassadrice · The Girls Table</title>
+<meta name="description" content="Candidate pour devenir ambassadrice The Girls Table et imaginer ta propre activité avec nous.">
+<link rel="canonical" href="https://thegirlstableparis.com/candidature-ambassadrice.html">
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Girls Table">
+<meta property="og:title" content="Candidature Ambassadrice · The Girls Table">
+<meta property="og:image" content="https://thegirlstableparis.com/images/og-image.png">
+<meta property="og:url" content="https://thegirlstableparis.com/candidature-ambassadrice.html">
+<meta property="og:locale" content="fr_FR">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700;900&family=Pinyon+Script&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20270106p">
+<script data-goatcounter="https://thegirlstable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="index.html#top" class="logo"><span class="script">The</span> Girls Table</a>
+  </nav>
+</header>
+
+<main>
+  <section class="legal-page candidature-page">
+    <div class="container">
+      <a href="index.html#ambassadrice" class="legal-back">← Retour au site</a>
+      <h1>Candidature Ambassadrice</h1>
+      <p class="legal-updated">Chaque mois, quelques filles sont choisies pour imaginer et animer une activité The Girls Table. Remplis ce formulaire pour candidater.</p>
+
+      <form id="ambassadriceForm" class="candidature-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-field">
+          <label for="prenom">Prénom *</label>
+          <input type="text" id="prenom" name="Prénom" required>
+        </div>
+
+        <div class="form-field">
+          <label for="insta">Ton Instagram ou TikTok *</label>
+          <input type="text" id="insta" name="Instagram ou TikTok" required>
+        </div>
+
+        <div class="form-field">
+          <label for="contact">Email ou numéro de téléphone pour te recontacter *</label>
+          <input type="text" id="contact" name="Contact" required>
+        </div>
+
+        <div class="form-field">
+          <label>Combien d'événements The Girls Table as-tu déjà faits ? *</label>
+          <div class="radio-group">
+            <label class="radio-option"><input type="radio" name="Nombre d'événements" value="Moins de 5" required> Moins de 5</label>
+            <label class="radio-option"><input type="radio" name="Nombre d'événements" value="5 à 10"> 5 à 10</label>
+            <label class="radio-option"><input type="radio" name="Nombre d'événements" value="11 à 20"> 11 à 20</label>
+            <label class="radio-option"><input type="radio" name="Nombre d'événements" value="Plus de 20"> Plus de 20</label>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="idee">Quelle activité aimerais-tu imaginer et animer avec The Girls Table ? Décris ton idée. *</label>
+          <textarea id="idee" name="Idée d'activité" rows="4" required></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="pourquoi">Pourquoi cette activité, et pourquoi toi ? *</label>
+          <textarea id="pourquoi" name="Motivation" rows="4" required></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="lieu">As-tu déjà un lieu ou un partenaire en tête pour cette activité ? Si oui, lequel ?</label>
+          <textarea id="lieu" name="Lieu ou partenaire" rows="3"></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="experience">As-tu déjà organisé un événement, animé un atelier ou géré un groupe avant ? Raconte.</label>
+          <textarea id="experience" name="Expérience" rows="3"></textarea>
+        </div>
+
+        <div class="form-field">
+          <label for="dispo">Quand es-tu disponible pour animer cette activité ? *</label>
+          <input type="text" id="dispo" name="Disponibilités" required>
+        </div>
+
+        <div class="form-field consent-field">
+          <p class="consent-text">En soumettant ce formulaire, je comprends et j'accepte que : les idées et propositions partagées ici restent la propriété de The Girls Table et peuvent être utilisées par l'association, que je sois choisie ou non ; je m'engage à ne pas utiliser le concept, la méthode de matching ou les formats d'événements de The Girls Table pour créer ou rejoindre un projet similaire ou concurrent, pendant ou après ma participation, sans accord écrit préalable ; je ne partagerai pas ces informations avec des tiers.</p>
+          <label class="checkbox-option">
+            <input type="checkbox" name="Conditions acceptées" value="Oui" required>
+            Je lis et j'accepte ces conditions
+          </label>
+        </div>
+
+        <button type="submit" class="btn">Envoyer ma candidature</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="images/logo.png" alt="The Girls Table" class="footer-logo" />
+  <p>Paris</p>
+  <p>© 2026 The Girls Table. Tous droits réservés.</p>
+  <div class="footer-links">
+    <a href="mentions-legales.html">Mentions légales</a>
+    <a href="politique-confidentialite.html">Confidentialité</a>
+    <a href="cgv.html">CGV</a>
+  </div>
+</footer>
+
+<script src="script.js?v=20270106p"></script>
+</body>
+</html>

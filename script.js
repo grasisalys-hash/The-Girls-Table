@@ -55,3 +55,30 @@ if (carouselTrack) {
 
   setActive(0);
 }
+
+const ambassadriceForm = document.getElementById('ambassadriceForm');
+if (ambassadriceForm) {
+  const statusEl = document.getElementById('formStatus');
+  ambassadriceForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    statusEl.textContent = 'Envoi en cours...';
+    statusEl.classList.remove('success');
+    try {
+      const response = await fetch(ambassadriceForm.action, {
+        method: 'POST',
+        body: new FormData(ambassadriceForm),
+        headers: { Accept: 'application/json' },
+      });
+      if (response.ok) {
+        ambassadriceForm.reset();
+        ambassadriceForm.style.display = 'none';
+        statusEl.textContent = 'Merci ! Ta candidature a bien été envoyée. On revient vers toi si elle est retenue.';
+        statusEl.classList.add('success');
+      } else {
+        statusEl.textContent = "Une erreur est survenue, réessaie ou écris-nous directement à thegirlstableparis@gmail.com.";
+      }
+    } catch (err) {
+      statusEl.textContent = "Une erreur est survenue, réessaie ou écris-nous directement à thegirlstableparis@gmail.com.";
+    }
+  });
+}

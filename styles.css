@@ -761,3 +761,60 @@ footer {
   cursor: pointer;
 }
 .carousel-dot.active { background: var(--red); }
+
+/* ---------- Candidature form ---------- */
+.candidature-form {
+  margin-top: 36px;
+  max-width: 640px;
+}
+.form-field { margin-bottom: 24px; }
+.form-field label {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+.form-field input[type="text"],
+.form-field textarea {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--cream-card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  resize: vertical;
+}
+.form-field input[type="text"]:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: var(--red);
+}
+.radio-group { display: flex; flex-direction: column; gap: 10px; }
+.radio-option, .checkbox-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-weight: 400;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.radio-option input, .checkbox-option input { margin-top: 3px; accent-color: var(--red); }
+.consent-field {
+  background: var(--cream-card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+.consent-text {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+.checkbox-option { color: var(--ink); font-weight: 600; }
+.form-status { margin-top: 14px; font-size: 0.9rem; color: var(--ink-soft); }
+.form-status.success { color: var(--red); font-weight: 600; }
