@@ -833,3 +833,23 @@ footer {
   height: 1500px;
   border: none;
 }
+
+/* ---------- Matching info toggle ---------- */
+.matching-info summary {
+  list-style: none;
+  cursor: pointer;
+}
+.matching-info summary::-webkit-details-marker { display: none; }
+.matching-info-card {
+  margin-top: 12px;
+  background: var(--cream-card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+.matching-info-card p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
